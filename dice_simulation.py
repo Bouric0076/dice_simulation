@@ -52,11 +52,11 @@ def display_results(face_counts, num_rolls=1000):
     for face in range(1, 7):
         count = face_counts[face]
         frequency = (count / num_rolls) * 100
-        print(f"Face {face:<5} {count:<10} {frequency:<11.2f}%  {expected:.2f}")
+        print(f"Face {face:<5} {count:<10} {frequency:<11.1f}%  {expected:.1f}")
 
     print("=" * 45)
     print(f"Total rolls: {num_rolls}")
-    print(f"Expected per face (theoretical): {expected:.2f} ({100/6:.2f}%)")
+    print(f"Expected per face (theoretical): {expected:.1f} ({100/6:.1f}%)")
 
 
 # ── Main ──────────────────────────────────────────
